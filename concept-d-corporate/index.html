@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Psyence Biomedical Ltd. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;1,500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  Psyence Biomedical Ltd. — IR display banner, 300x600 — Concept D: Corporate site / brand-native.
+  Promotes: https://media-console-group.github.io/psyencebiomedical-ir-concept/
+  Styled from the company's own CORPORATE website (https://psyencebiomed.com/), not the IR
+  landing page that Concepts A-C are built from: its white header + logo
+  lockup, heading/body fonts, palette, accent underline bars, button style
+  and footer strip. "Homepage in miniature": each slide is one module of the
+  corporate homepage, alternating photo and light grounds. Psyence's build uses: 1 hero + intro -> 2 section + strip + stats -> 3 news card -> 4 photo band.
+  Module classes (m-hero / m-stats / m-split / m-band) and the shared parts
+  (d-stat, d-list, d-arrows) live in style.css; every colour is a :root token
+  filled from brand.json "corp". Psyence's build: capsule hero + intro, trial strip + stats, news card, photo band. Photos are the site's own photography, cropped into assets/;
+  assets/logo.svg is the site's own logo file. Every claim comes from the
+  project fact sheet (.tmp/facts.md).
+-->
+
+<div id="banner" aria-label="Psyence Biomedical Ltd. investor relations advertisement">
+
+  <div id="slides">
+
+    <!-- Slide 1: Overview -->
+    <section class="slide p-hero" data-index="0">
+      <!-- Module: homepage hero (sage capsule photo, big white wordmark) + the "Psyence Biomed" intro on white.
+           Facts: Dec 1 and Dec 14, 2026 releases (About Psyence BioMed). -->
+      <div class="p-top"><img class="p-photo" src="assets/hero.jpg" alt="Capsules, photo from psyencebiomed.com"><img class="p-wm" src="assets/wordmark.png" alt="Psyence BioMed"></div>
+      <div class="p-body">
+        <h2 class="p-h">Psyence <em>Biomed</em></h2>
+        <p>Developing nature-derived psilocybin and ibogaine neuroplastogen medicines for unmet mental health needs, with its Texas subsidiary, Texas Ibogaine Research Corporation.</p>
+      </div>
+    </section>
+
+    <!-- Slide 2: NPX-5 trial -->
+    <section class="slide p-white" data-index="1">
+      <!-- Module: section heading with the sage rule ("Our Mission" / "Our News") above a photo strip and stats.
+           Facts: Dec 1, 2026 release; Apr 23, 2026 release; IR page (trial design). -->
+      <h2 class="p-h">Our <em>Trial</em></h2>
+      <div class="p-rule"></div>
+      <div class="p-strip"><img src="assets/trial.jpg" alt="Illustrative image from psyencebiomed.com: three people walking outdoors"><span>Illustrative image</span></div>
+      <p class="p-lead">NPX-5, a nature-derived psilocybin candidate, in a randomized, double-blind Phase 2b trial in adjustment disorder in patients with cancer, in palliative care.</p>
+      <div class="p-stats">
+        <div><b>5</b><span>Australian sites dosing</span></div>
+        <div><b>2b</b><span>Phase, double-blind</span></div>
+        <div><b>2027</b><span>Topline, anticipated</span></div>
+      </div>
+    </section>
+
+    <!-- Slide 3: News -->
+    <section class="slide p-white" data-index="2">
+      <!-- Module: homepage "Our News" card (teal border, image, date, title, excerpt, "Continue reading").
+           Facts: Dec 14, 2026 release. -->
+      <h2 class="p-h">Our <em>News</em></h2>
+      <div class="p-rule"></div>
+      <article class="p-card">
+        <img src="assets/news.jpg" alt="Iboga bark in a glass dish: the news image for the December 14, 2026 release">
+        <p class="p-date">December 14, 2026</p>
+        <h3>First ibogaine consignment exported for its U.S. program in Texas</h3>
+        <p>In transit to Benuvia&rsquo;s DEA-registered facility in Round Rock, Texas, for planned cGMP manufacture.</p>
+        <span class="p-more">Continue reading</span>
+      </article>
+    </section>
+
+    <!-- Slide 4: Balance sheet -->
+    <section class="slide p-band" data-index="3">
+      <!-- Module: homepage full-width photo band with the white "Informed by nature and guided by science" headline.
+           Facts: Dec 1, 2026 release; interim statements, Sep 30, 2026 (6-K filed Nov 19, 2026). -->
+      <img class="d-photo" src="assets/band.jpg" alt="Laboratory dish and tweezers, photo from psyencebiomed.com">
+      <div class="p-shade"></div>
+      <h2 class="p-bh">Informed by nature<br>and guided by science</h2>
+      <div class="p-bstats">
+        <div><b>US$21.1M</b><span>Cash at Sep 30, 2026, unaudited</span></div>
+        <div><b>No debt</b><span>One class of common shares</span></div>
+        <div><b>~US$710K</b><span>Australian R&amp;D rebate, received Nov 10, 2026</span></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Persistent chrome — the corporate site's header, never rotates -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <img id="logo" src="assets/logo.png" alt="Psyence Biomedical Ltd." width="110" height="28">
+    <span id="ticker">NASDAQ&nbsp;|&nbsp;PBM</span>
+  </header>
+
+  <!-- Slider controls: round navy buttons, like the homepage slider's pause control -->
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: NPX-5 trial"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: News"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: Balance sheet"></button>
+    </div>
+
+    <!-- The corporate site's .btn: radius/gradient border from brand.json corp, arrow after the label -->
+    <a href="#" id="cta">
+      <span>Investors</span>
+      <svg id="cta-arrow" viewBox="0 0 24 25" aria-hidden="true"><path d="M12 4.18066L10.585 5.59566L16.17 11.1807H4V13.1807H16.17L10.585 18.7657L12 20.1807L20 12.1807L12 4.18066Z"/></svg>
+    </a>
+
+    <!-- The corporate site's footer strip, carrying the required forward-looking-statements line -->
+    <p id="fls"><span>NPX-5 and ibogaine are investigational and not FDA-approved. PsyLabs is a related party. Forward-looking statements, including trial timing, ibogaine supply and manufacture; see SEC filings for risk factors.</span></p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
